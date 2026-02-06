@@ -1,1 +1,1 @@
-# AI-Medical-ChatBot-using-RAG-MediBot-
+# AI-Medical-ChatBot-using-RAG-MediBot
